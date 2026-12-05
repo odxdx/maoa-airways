@@ -2,6 +2,9 @@
 
 A small airline booking site for a university web course. It uses plain PHP, HTML, CSS, JavaScript, and MySQL. There is no framework, dependency install, or frontend build step.
 
+<img width="1917" height="1033" alt="image" src="https://github.com/user-attachments/assets/9b0ba888-a4a7-4928-8cc9-524543c469e9" />
+
+
 ## Run locally with Laragon
 
 The steps below run this project from its current folder, `D:\Study\web-project\maoa-airways`, so you can edit the files here without copying them.
