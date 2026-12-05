@@ -43,6 +43,7 @@ The current database settings in `config.php` and `install.php` expect MySQL at 
 
 | File/folder | Purpose |
 | --- | --- |
+| `Project-context.md` | Detailed project facts and guidance for future presentations, visuals, and AI agents |
 | `config.php` | Database connection, session, and shared helper functions |
 | `database.sql` | Database schema and demo data; destructive when re-run |
 | `install.php` | Local one-time database initializer |
