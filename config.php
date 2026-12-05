@@ -5,7 +5,7 @@ session_start();
 const DB_HOST = 'localhost';
 const DB_NAME = 'maoa_airways';
 const DB_USER = 'root';
-const DB_PASS = '';          // XAMPP default
+const DB_PASS = '';          // Common Laragon default
 const BUSINESS_ROWS = 3;     // rows 1-3 are business class
 const BUSINESS_FACTOR = 1.8; // business costs 80% more
 const SEAT_LETTERS = ['A', 'B', 'C', 'D', 'E', 'F'];
@@ -17,7 +17,7 @@ try {
     ]);
 } catch (PDOException $e) {
     if (basename($_SERVER['SCRIPT_NAME']) !== 'install.php') {
-        die('Database not found. Start MySQL in XAMPP, then open <a href="install.php">install.php</a> once.');
+        die('Database not found. Start MySQL in Laragon, then open <a href="install.php">install.php</a> once.');
     }
 }
 

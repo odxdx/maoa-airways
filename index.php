@@ -172,6 +172,17 @@ require 'partials/header.php';
       <li><strong>Choose your seat</strong><span>See the whole cabin. Rows 1 to 3 are business class.</span></li>
       <li><strong>Pay or hold</strong><span>Pay now, or keep it pending and pay later from My trips.</span></li>
     </ol>
+    <div class="steps-cta">
+      <div>
+        <span class="steps-cta-kicker">Your next journey starts here</span>
+        <h3>Ready for takeoff?</h3>
+        <p>Find the flight that fits your plans.</p>
+      </div>
+      <a class="btn btn-gold steps-cta-link" href="flights.php">
+        Explore flights
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
   </div>
 </section>
 <?php require 'partials/footer.php'; ?>

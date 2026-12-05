@@ -157,6 +157,13 @@ a.board-row:hover .board-go, a.board-row:focus-visible .board-go { opacity: 1; t
 .step-line li::before { content: counter(s); width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; background: var(--night); color: var(--gold-2); font: 1.2rem var(--display); margin-bottom: .8rem; box-shadow: 0 0 0 6px var(--sand-2); }
 .step-line strong { font: 1.3rem var(--display); font-weight: 400; }
 .step-line span { color: var(--ink-2); max-width: 30ch; }
+.steps-cta { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; margin-top: 3rem; padding: 1.6rem 2rem; border: 1px solid rgb(243 216 143 / .24); border-radius: 18px; background: var(--night); color: var(--cream); box-shadow: 0 16px 36px -24px rgb(11 27 58 / .7); animation: rise .8s .2s var(--ease) both; }
+.steps-cta-kicker { display: block; color: var(--gold-2); font-size: .75rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
+.steps-cta h3 { margin: .25rem 0; font-size: 1.55rem; }
+.steps-cta p { margin: 0; color: #C9C1AE; }
+.steps-cta-link { flex: 0 0 auto; }
+.steps-cta-link svg { transition: transform .3s var(--ease); }
+.steps-cta-link:hover svg { transform: translateX(4px); }
 
 /* footer */
 .site-footer { background: var(--night); color: #C9C1AE; }
@@ -352,6 +359,7 @@ tbody tr:last-child td { border-bottom: 0; }
   .step-line::before { top: 22px; bottom: 22px; left: 22px; right: auto; border-top: 0; border-left: 2px dashed var(--gold); }
   .step-line li { padding-left: 4.2rem; }
   .step-line li::before { position: absolute; left: 0; top: 0; }
+  .steps-cta { align-items: flex-start; flex-direction: column; padding: 1.4rem; }
   .trip { grid-template-columns: 56px 1fr; }
   .trip-side { flex-direction: row; align-items: center; grid-column: 2; justify-content: space-between; }
   .trip-actions { grid-column: 1 / -1; justify-content: flex-end; }

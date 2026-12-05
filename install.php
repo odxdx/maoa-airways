@@ -6,5 +6,5 @@ try {
     $pdo->exec(file_get_contents(__DIR__ . '/database.sql'));
     echo '<p style="font-family:sans-serif">Database ready. <a href="index.php">Open MAOA Airways</a></p>';
 } catch (PDOException $e) {
-    echo '<p style="font-family:sans-serif">Install failed: ' . htmlspecialchars($e->getMessage()) . '<br>Is MySQL running in XAMPP?</p>';
+    echo '<p style="font-family:sans-serif">Install failed: ' . htmlspecialchars($e->getMessage()) . '<br>Is MySQL running in Laragon?</p>';
 }
