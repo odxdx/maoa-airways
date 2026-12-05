@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 44" role="img" aria-label="MAOA Airways winged sun">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F3D88F"/>
+      <stop offset="1" stop-color="#C8973A"/>
+    </linearGradient>
+    <g id="wing" fill="url(#g)">
+      <path d="M49 15 C37 8 19 6 2 9 C18 12 34 16 49 21 Z"/>
+      <path d="M49 23 C39 19 25 18 10 21 C24 23 38 26 49 29 Z"/>
+      <path d="M50 31 C43 28 33 28 21 31 C32 32 43 34 50 36 Z"/>
+    </g>
+  </defs>
+  <use href="#wing"/>
+  <use href="#wing" transform="translate(120 0) scale(-1 1)"/>
+  <circle cx="60" cy="22" r="10" fill="url(#g)"/>
+  <circle cx="60" cy="22" r="6.5" fill="none" stroke="#0B1B3A" stroke-width="1.4"/>
+  <path d="M55.5 23.2 L64.8 20.2 L65.6 21.6 L57.6 25 Z" fill="#0B1B3A"/>
+</svg>
