@@ -14,11 +14,11 @@ Clone the repository anywhere, then run it from that folder.
 3. In a Command Prompt-style terminal, run:
 
    ```bat
-   cd /d path	o\maoa-airways
+   cd /d path\to\maoa-airways
    php -S 127.0.0.1:8000
    ```
 
-   If your Laragon terminal is PowerShell, use `Set-Location path	o\maoa-airways` instead of the `cd` line. Leave the terminal open while developing. If `php` is not recognized or `pdo_mysql` is missing, select a Laragon PHP version with the `pdo_mysql` extension enabled before starting the server.
+   If your Laragon terminal is PowerShell, use `Set-Location path\to\maoa-airways` instead of the `cd` line. Leave the terminal open while developing. If `php` is not recognized or `pdo_mysql` is missing, select a Laragon PHP version with the `pdo_mysql` extension enabled before starting the server.
 
 4. **First run only:** open <http://127.0.0.1:8000/install.php>. Wait for the "Database ready" message.
 5. Open <http://127.0.0.1:8000/> to use the app.
