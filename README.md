@@ -7,18 +7,18 @@ A small airline booking site for a university web course. It uses plain PHP, HTM
 
 ## Run locally with Laragon
 
-The steps below run this project from its current folder, `D:\Study\web-project\maoa-airways`, so you can edit the files here without copying them.
+Clone the repository anywhere, then run it from that folder.
 
 1. Open Laragon and click **Start All**. Confirm that MySQL is running. The app will use Laragon's MySQL; the PHP development server below serves the site.
 2. In Laragon, choose **Menu > PHP > Version > 8.3.26**, then open **Laragon > Terminal**. This PHP version has the `pdo_mysql` driver enabled in this setup. Run `php -m` and confirm `pdo_mysql` appears in the list before continuing.
 3. In a Command Prompt-style terminal, run:
 
    ```bat
-   cd /d "D:\Study\web-project\maoa-airways"
+   cd /d path	o\maoa-airways
    php -S 127.0.0.1:8000
    ```
 
-   If your Laragon terminal is PowerShell, use `Set-Location 'D:\Study\web-project\maoa-airways'` instead of the `cd` line. Leave the terminal open while developing. If `php` is not recognized or `pdo_mysql` is missing, select a Laragon PHP version with the `pdo_mysql` extension enabled before starting the server.
+   If your Laragon terminal is PowerShell, use `Set-Location path	o\maoa-airways` instead of the `cd` line. Leave the terminal open while developing. If `php` is not recognized or `pdo_mysql` is missing, select a Laragon PHP version with the `pdo_mysql` extension enabled before starting the server.
 
 4. **First run only:** open <http://127.0.0.1:8000/install.php>. Wait for the "Database ready" message.
 5. Open <http://127.0.0.1:8000/> to use the app.
