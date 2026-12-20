@@ -13,7 +13,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     check_csrf();
     $seat = strtoupper($_POST['seat'] ?? '');
     $name = trim($_POST['passenger'] ?? '');
-    $valid = preg_match('/^(\d{1,2})([A-F])$/', $seat, $m) && $m[1] >= 1 && $m[1] <= $flight['seat_rows'];
+    $valid = preg_match('/^([1-9]\d?)([A-F])$/', $seat, $m) && $m[1] >= 1 && $m[1] <= $flight['seat_rows'];
     if (!$open) $error = 'This flight is no longer taking bookings.';
     elseif (!$valid) $error = 'Pick a seat on the map first.';
     elseif (strlen($name) < 2) $error = 'Enter the passenger’s full name as it appears on their ID.';
